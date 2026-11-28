@@ -1,6 +1,6 @@
 <h1 align="center">HenvagDev</h1>
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&center=true&vCenter=true&width=380&lines=Information+Science+Student;Check+out+my+projects!" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&center=true&vCenter=true&width=380&lines=Information+Science+Graduate;Check+out+my+projects!" alt="Typing SVG" />
 </p>
 
 ---
